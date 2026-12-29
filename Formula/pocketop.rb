@@ -1,28 +1,28 @@
 class Pocketop < Formula
   desc "System monitor with history, alerts and a terminal interface"
   homepage "https://github.com/pixelactstudio/pocketop"
-  version "0.1.0"
+  version "0.2.0"
   license "GPL-3.0-only"
 
   download = "https://github.com/pixelactstudio/pocketop/releases/download/v#{version}/pocketop"
   on_macos do
     on_arm do
       url "#{download}-aarch64-apple-darwin.tar.gz"
-      sha256 "f6988de571c5b7cbc851df7549ac777b610d4d5b0f9893380ba3d95641ffbb37"
+      sha256 "7922350810a93d24bb672886ec81eb3081ebe7fd57af4c07ea18eb33b70c1f89"
     end
     on_intel do
       url "#{download}-x86_64-apple-darwin.tar.gz"
-      sha256 "3d6062ec320f269d5d27664161708eaea9e8539987e7fcf6ce8145e1320ec09e"
+      sha256 "c2b17b6320e40cb190bcbdbd218e872d13ff4cb6eec5a5964e90ba1b6455e913"
     end
   end
   on_linux do
     on_arm do
       url "#{download}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "260514141ff801d4a44a6c626f422bd85fbb9c3b1f742f57fb5fec3cde61b762"
+      sha256 "330fc528c5a2f4a07b3d10df44b260c655d530ab02e51054eb0855eceed2c1af"
     end
     on_intel do
       url "#{download}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "19c9554a6de9c3c33edaf5d203aa928c1fc1941e182aa1daed58a9daaf5b2f16"
+      sha256 "bf4379bfb472f2851424c8a5b9ed969befc3733c969e33c018b938bb90ceb568"
     end
   end
 
