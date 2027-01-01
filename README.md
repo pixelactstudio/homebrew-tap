@@ -1,9 +1,11 @@
 # Homebrew formulas of Pixelact Studio
 
 ```sh
-brew install pixelactstudio/tap/pocketop
+brew install pixelactstudio/tap/<name>
 ```
 
-[Pocketop](https://github.com/pixelactstudio/pocketop) is a system monitor with history, alerts and a
-terminal interface. Its release workflow writes the formula here. Report problems
-[there](https://github.com/pixelactstudio/pocketop/issues).
+| Name | What it is |
+|---|---|
+| [`pocketop`](https://github.com/pixelactstudio/pocketop) | A system monitor with history, alerts and a terminal interface |
+
+The release workflow of each app writes its formula here. Report problems in the repository of the app.
